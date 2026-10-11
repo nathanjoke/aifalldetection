@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; color: #1e293b; background: #eef2f7; }
+.card { @apply rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200/70; }
+.label { @apply text-[11px] font-semibold uppercase tracking-wider text-slate-400; }
